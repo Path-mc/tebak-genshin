@@ -2,12 +2,12 @@
     {
         "img": "https://files.catbox.moe/zrx9mj.jpg",
         "jawaban": "Aether",
-        "deskripsi": "element: Anemo, region: Traveler"
+        "deskripsi": "element: Anemo, region: Unknown"
     },
     {
         "img": "https://files.catbox.moe/0dkyt3.jpg",
         "jawaban": "Lumine",
-        "deskripsi": "element: Anemo, region: Traveler"
+        "deskripsi": "element: Anemo, region: Unknown"
     },
     {
         "img": "https://files.catbox.moe/vbqk1f.jpg",
@@ -362,7 +362,7 @@
     {
         "img": "https://files.catbox.moe/blokfc.jpg",
         "jawaban": "Iansan",
-        "deskripsi": "element: Pyro, region: Nathal"
+        "deskripsi": "element: Electro, region: Natlan"
     },
     {
         "img": "https://files.catbox.moe/10fjli.jpg",
